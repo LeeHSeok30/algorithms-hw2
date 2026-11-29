@@ -24,5 +24,8 @@ class TestAssignmentRules(unittest.TestCase):
 
     def test_required_outputs_exist(self):
         for relative in ("experiments/results.csv",
-                         "experiments/comparison.svg", "REPORT.md"):
+                         "experiments/comparison.svg",
+                         "experiments/chaining_baseline.csv",
+                         "experiments/chaining_baseline.svg",
+                         "REPORT.md"):
             self.assertTrue((ROOT / relative).exists(), relative)

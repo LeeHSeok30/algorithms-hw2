@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="Arial, sans-serif">
+<rect width="760" height="460" fill="#fff"/>
+<text x="68" y="24" font-size="17" font-weight="700">개별 체이닝: 실험값과 이론값</text>
+<line x1="68" x2="580" y1="400.0" y2="400.0" stroke="#e1e6ec"/>
+<text x="59" y="404.0" text-anchor="end" fill="#66717f">0</text>
+<line x1="68" x2="580" y1="320.4" y2="320.4" stroke="#e1e6ec"/>
+<text x="59" y="324.4" text-anchor="end" fill="#66717f">1</text>
+<line x1="68" x2="580" y1="240.9" y2="240.9" stroke="#e1e6ec"/>
+<text x="59" y="244.9" text-anchor="end" fill="#66717f">2</text>
+<line x1="68" x2="580" y1="161.3" y2="161.3" stroke="#e1e6ec"/>
+<text x="59" y="165.3" text-anchor="end" fill="#66717f">3</text>
+<line x1="68" x2="580" y1="81.8" y2="81.8" stroke="#e1e6ec"/>
+<text x="59" y="85.8" text-anchor="end" fill="#66717f">4</text>
+<text x="68.0" y="424" text-anchor="middle" fill="#66717f">0.25</text>
+<text x="102.1" y="424" text-anchor="middle" fill="#66717f">0.5</text>
+<text x="170.4" y="424" text-anchor="middle" fill="#66717f">1</text>
+<text x="306.9" y="424" text-anchor="middle" fill="#66717f">2</text>
+<text x="580.0" y="424" text-anchor="middle" fill="#66717f">4</text>
+<text x="324.0" y="448" text-anchor="middle">적재율 α</text>
+<text x="17" y="221.0" text-anchor="middle" transform="rotate(-90 17 221.0)">평균 비교 노드 수</text>
+<polyline points="68.0,310.6 102.1,300.1 170.4,280.8 306.9,240.9 580.0,161.3" fill="none" stroke="#1769e0" stroke-width="2.4"/>
+<line x1="602" x2="634" y1="62" y2="62" stroke="#1769e0" stroke-width="2.4"/>
+<text x="642" y="66" font-size="12">성공 실험</text>
+<polyline points="68.0,310.5 102.1,300.6 170.4,280.7 306.9,240.9 580.0,161.3" fill="none" stroke="#1769e0" stroke-width="2.4" stroke-dasharray="6 4"/>
+<line x1="602" x2="634" y1="90" y2="90" stroke="#1769e0" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="642" y="94" font-size="12">성공 이론</text>
+<polyline points="68.0,379.6 102.1,359.9 170.4,319.2 306.9,239.7 580.0,81.1" fill="none" stroke="#1c8c5e" stroke-width="2.4"/>
+<line x1="602" x2="634" y1="118" y2="118" stroke="#1c8c5e" stroke-width="2.4"/>
+<text x="642" y="122" font-size="12">실패 실험</text>
+<polyline points="68.0,380.1 102.1,360.2 170.4,320.4 306.9,240.9 580.0,81.8" fill="none" stroke="#1c8c5e" stroke-width="2.4" stroke-dasharray="6 4"/>
+<line x1="602" x2="634" y1="146" y2="146" stroke="#1c8c5e" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="642" y="150" font-size="12">실패 이론</text>
+</svg>

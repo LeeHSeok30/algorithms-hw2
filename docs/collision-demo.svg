@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" font-family="Arial, 'Noto Sans KR', sans-serif">
+  <rect width="1200" height="690" fill="#f7f9fc"/>
+  <text x="60" y="68" font-size="34" font-weight="700" fill="#17202a">실제 해시 충돌 시연 결과</text>
+  <text x="60" y="108" font-size="19" fill="#52606d">M=11 · h=(31h+ord(c)) mod 11 · 세 URL의 시작 칸은 모두 0</text>
+
+  <rect x="60" y="145" width="1080" height="120" rx="16" fill="#fff" stroke="#d9e1ea"/>
+  <text x="90" y="184" font-size="18" font-weight="700" fill="#17202a">같은 시작 칸을 만든 실제 입력</text>
+  <text x="90" y="219" font-size="18" fill="#334155">item-0</text>
+  <text x="280" y="219" font-size="18" fill="#334155">item-19</text>
+  <text x="480" y="219" font-size="18" fill="#334155">item-20</text>
+  <text x="720" y="219" font-size="18" font-weight="700" fill="#c53232">horner_hash(url, 11) = 0</text>
+
+  <rect x="60" y="300" width="1080" height="145" rx="16" fill="#fff4f4" stroke="#c53232" stroke-width="2"/>
+  <text x="90" y="342" font-size="23" font-weight="700" fill="#9f1c1c">개별 체이닝 · 0번 칸</text>
+  <rect x="90" y="365" width="230" height="52" rx="10" fill="#fff" stroke="#c53232" stroke-width="2"/>
+  <rect x="390" y="365" width="230" height="52" rx="10" fill="#fff" stroke="#c53232" stroke-width="2"/>
+  <rect x="690" y="365" width="230" height="52" rx="10" fill="#fff" stroke="#c53232" stroke-width="2"/>
+  <text x="205" y="398" text-anchor="middle" font-size="18" fill="#17202a">item-20</text>
+  <text x="505" y="398" text-anchor="middle" font-size="18" fill="#17202a">item-19</text>
+  <text x="805" y="398" text-anchor="middle" font-size="18" fill="#17202a">item-0</text>
+  <text x="350" y="399" text-anchor="middle" font-size="26" fill="#65758b">→</text>
+  <text x="650" y="399" text-anchor="middle" font-size="26" fill="#65758b">→</text>
+  <text x="985" y="399" text-anchor="middle" font-size="20" font-weight="700" fill="#65758b">→ NULL</text>
+
+  <rect x="60" y="480" width="1080" height="145" rx="16" fill="#fff8ee" stroke="#e27919" stroke-width="2"/>
+  <text x="90" y="522" font-size="23" font-weight="700" fill="#995000">선형 탐지 · 충돌 후 이동</text>
+  <rect x="90" y="545" width="230" height="52" rx="10" fill="#fff" stroke="#e27919" stroke-width="2"/>
+  <rect x="390" y="545" width="230" height="52" rx="10" fill="#fff" stroke="#e27919" stroke-width="2"/>
+  <rect x="690" y="545" width="230" height="52" rx="10" fill="#fff" stroke="#e27919" stroke-width="2"/>
+  <text x="205" y="578" text-anchor="middle" font-size="18" fill="#17202a">0번 · item-0</text>
+  <text x="505" y="578" text-anchor="middle" font-size="18" fill="#17202a">1번 · item-19</text>
+  <text x="805" y="578" text-anchor="middle" font-size="18" fill="#17202a">2번 · item-20</text>
+  <text x="350" y="579" text-anchor="middle" font-size="26" fill="#65758b">→</text>
+  <text x="650" y="579" text-anchor="middle" font-size="26" fill="#65758b">→</text>
+  <text x="990" y="578" text-anchor="middle" font-size="18" font-weight="700" fill="#995000">탐지 경로 0→1→2</text>
+
+  <text x="60" y="665" font-size="17" fill="#52606d">같은 호너 해시 결과가 체인 연결과 다음 칸 탐지로 다르게 처리됨을 재현한다.</text>
+</svg>
