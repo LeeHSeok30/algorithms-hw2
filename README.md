@@ -16,6 +16,14 @@
 4. 첫 화면의 **충돌 시연 데이터 넣기**를 누르고 `/table`에서 빨간 체인과
    주황 탐지 경로를 확인합니다.
 
+## 실제 충돌 시연
+
+![같은 시작 칸에서 개별 체이닝과 선형 탐지가 다르게 충돌을 처리하는 결과](docs/collision-demo.svg)
+
+같은 URL 세 개가 같은 시작 칸에 도착합니다. 빨간색은 한 칸에 연결된 체인이고,
+주황색은 선형 탐지가 다음 빈 칸으로 이동한 경로입니다. 각 URL의 **호너 계산**을
+펼치면 마지막 값이 시작 칸과 같은지도 확인할 수 있습니다.
+
 ## 들어 있는 것
 
 | 파일 | 하는 일 |
@@ -54,11 +62,15 @@
 결과 파일은 `experiments/results.csv`와
 `experiments/comparison.svg`입니다.
 
+수업 6단계의 개별 체이닝 기준 실험(α=0.25~4)은
+`experiments/chaining_baseline.csv`와 `experiments/chaining_baseline.svg`에 따로
+저장합니다.
+
 ## 로컬에서 하기
 
 ```sh
-git clone https://github.com/<본인 계정>/<내 저장소>.git
-cd <내 저장소>
+git clone https://github.com/LeeHSeok30/algorithms-hw2.git
+cd algorithms-hw2
 docker compose up -d
 docker compose exec lab bash
 ```

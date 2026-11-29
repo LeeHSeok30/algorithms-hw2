@@ -21,6 +21,7 @@ serve:
 	@python3 src/server.py --port $(PORT)
 
 experiment:
+	@python3 experiments/chaining_baseline.py
 	@python3 experiments/probe_experiment.py
 
 clean:
