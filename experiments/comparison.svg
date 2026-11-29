@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="Arial, sans-serif">
+<rect width="920" height="520" fill="#ffffff"/>
+<text x="64" y="22" font-size="17" font-weight="700">적재율에 따른 평균 탐색 비용</text>
+<line x1="64" x2="700" y1="462.0" y2="462.0" stroke="#e1e6ec"/>
+<text x="55" y="466.0" text-anchor="end" fill="#66717f">0</text>
+<line x1="64" x2="700" y1="391.3" y2="391.3" stroke="#e1e6ec"/>
+<text x="55" y="395.3" text-anchor="end" fill="#66717f">10</text>
+<line x1="64" x2="700" y1="320.7" y2="320.7" stroke="#e1e6ec"/>
+<text x="55" y="324.7" text-anchor="end" fill="#66717f">20</text>
+<line x1="64" x2="700" y1="250.0" y2="250.0" stroke="#e1e6ec"/>
+<text x="55" y="254.0" text-anchor="end" fill="#66717f">30</text>
+<line x1="64" x2="700" y1="179.3" y2="179.3" stroke="#e1e6ec"/>
+<text x="55" y="183.3" text-anchor="end" fill="#66717f">40</text>
+<line x1="64" x2="700" y1="108.7" y2="108.7" stroke="#e1e6ec"/>
+<text x="55" y="112.7" text-anchor="end" fill="#66717f">50</text>
+<line x1="64" x2="700" y1="38.0" y2="38.0" stroke="#e1e6ec"/>
+<text x="55" y="42.0" text-anchor="end" fill="#66717f">60</text>
+<text x="64.0" y="484" text-anchor="middle" fill="#66717f">0.1</text>
+<text x="143.5" y="484" text-anchor="middle" fill="#66717f">0.2</text>
+<text x="223.0" y="484" text-anchor="middle" fill="#66717f">0.3</text>
+<text x="302.5" y="484" text-anchor="middle" fill="#66717f">0.4</text>
+<text x="382.0" y="484" text-anchor="middle" fill="#66717f">0.5</text>
+<text x="461.5" y="484" text-anchor="middle" fill="#66717f">0.6</text>
+<text x="541.0" y="484" text-anchor="middle" fill="#66717f">0.7</text>
+<text x="620.5" y="484" text-anchor="middle" fill="#66717f">0.8</text>
+<text x="700.0" y="484" text-anchor="middle" fill="#66717f">0.9</text>
+<text x="382.0" y="508" text-anchor="middle">적재율 α</text>
+<text x="16" y="250.0" text-anchor="middle" transform="rotate(-90 16 250.0)">평균 비교 횟수</text>
+<polyline points="64.0,454.6 143.5,454.2 223.0,453.9 302.5,453.5 382.0,453.1 461.5,452.8 541.0,452.4 620.5,452.1 700.0,451.7" fill="none" stroke="#1769e0" stroke-width="2.2"/>
+<line x1="720" x2="748" y1="52" y2="52" stroke="#1769e0" stroke-width="2.2"/>
+<text x="755" y="56" font-size="12">체이닝 성공 실험</text>
+<polyline points="64.0,454.6 143.5,454.2 223.0,453.9 302.5,453.5 382.0,453.2 461.5,452.8 541.0,452.5 620.5,452.1 700.0,451.8" fill="none" stroke="#1769e0" stroke-width="2.2" stroke-dasharray="6 4"/>
+<line x1="720" x2="748" y1="77" y2="77" stroke="#1769e0" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="755" y="81" font-size="12">체이닝 성공 이론</text>
+<polyline points="64.0,461.3 143.5,460.6 223.0,459.9 302.5,459.2 382.0,458.5 461.5,457.8 541.0,457.0 620.5,456.3 700.0,455.6" fill="none" stroke="#1c8c5e" stroke-width="2.2"/>
+<line x1="720" x2="748" y1="102" y2="102" stroke="#1c8c5e" stroke-width="2.2"/>
+<text x="755" y="106" font-size="12">체이닝 실패 실험</text>
+<polyline points="64.0,461.3 143.5,460.6 223.0,459.9 302.5,459.2 382.0,458.5 461.5,457.8 541.0,457.1 620.5,456.3 700.0,455.6" fill="none" stroke="#1c8c5e" stroke-width="2.2" stroke-dasharray="6 4"/>
+<line x1="720" x2="748" y1="127" y2="127" stroke="#1c8c5e" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="755" y="131" font-size="12">체이닝 실패 이론</text>
+<polyline points="64.0,454.5 143.5,454.0 223.0,453.4 302.5,452.6 382.0,451.3 461.5,449.8 541.0,446.8 620.5,440.0 700.0,427.0" fill="none" stroke="#e27919" stroke-width="2.2"/>
+<line x1="720" x2="748" y1="152" y2="152" stroke="#e27919" stroke-width="2.2"/>
+<text x="755" y="156" font-size="12">선형 성공 실험</text>
+<polyline points="64.0,454.5 143.5,454.1 223.0,453.4 302.5,452.6 382.0,451.4 461.5,449.6 541.0,446.7 620.5,440.8 700.0,423.1" fill="none" stroke="#e27919" stroke-width="2.2" stroke-dasharray="6 4"/>
+<line x1="720" x2="748" y1="177" y2="177" stroke="#e27919" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="755" y="181" font-size="12">선형 성공 이론</text>
+<polyline points="64.0,454.1 143.5,452.9 223.0,451.3 302.5,448.6 382.0,444.5 461.5,436.6 541.0,420.3 620.5,367.9 700.0,164.4" fill="none" stroke="#c53232" stroke-width="2.2"/>
+<line x1="720" x2="748" y1="202" y2="202" stroke="#c53232" stroke-width="2.2"/>
+<text x="755" y="206" font-size="12">선형 실패 실험</text>
+<polyline points="64.0,454.1 143.5,452.9 223.0,451.3 302.5,448.7 382.0,444.3 461.5,436.4 541.0,419.2 620.5,370.1 700.0,105.1" fill="none" stroke="#c53232" stroke-width="2.2" stroke-dasharray="6 4"/>
+<line x1="720" x2="748" y1="227" y2="227" stroke="#c53232" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="755" y="231" font-size="12">선형 실패 이론</text>
+</svg>
